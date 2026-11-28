@@ -3,8 +3,8 @@ import { Home, School, Trees } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 const stats = [
-  { value: "52", label: "Little forests established" },
-  { value: "11,690", label: "Trees grown" },
+  { value: "154", label: "Little forests established" },
+  { value: "21,421", label: "Trees grown" },
   { value: "16", label: "Little forests in schools" },
 ]
 
@@ -16,7 +16,7 @@ const groups = [
     forests: "16",
     trees: "4,000",
   },
-  { title: "Total", icon: Trees, forests: "52", trees: "11,690", highlight: true },
+  { title: "Total", icon: Trees, forests: "154", trees: "21,421", highlight: true },
 ]
 
 export function ImpactSnapshot() {

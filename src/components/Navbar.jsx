@@ -124,12 +124,12 @@ export function Navbar() {
                 className="h-8 w-auto object-contain md:h-9"
               />
             </span>
-            <span className="font-serif text-lg leading-none">
+            {/* <span className="font-serif text-lg leading-none">
               Little Forest
               <span className="block text-[10px] font-sans font-medium tracking-[0.16em] text-muted-foreground uppercase">
                 Nursery
               </span>
-            </span>
+            </span> */}
           </Link>
 
           <nav className="hidden items-center gap-7 lg:flex">

@@ -1,7 +1,5 @@
 import { School, Users } from "lucide-react"
 
-import { HeroCarousel } from "@/components/HeroCarousel"
-
 const vision2030 = [
   {
     group: "Community forests",
@@ -44,25 +42,33 @@ export function About() {
   return (
     <section id="about" className="bg-secondary/40 py-20 lg:py-28">
       <div className="container">
-        <div className="grid items-center gap-12 lg:grid-cols-[5fr_7fr] lg:gap-14">
-          <div>
-            <p className="eyebrow">About us</p>
-            <h2 className="mt-3 text-3xl leading-tight sm:text-4xl">
-              A nature-inspired social enterprise, rooted in Bomet.
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              Little Forest Nursery Limited is a nature-inspired women owned
-              social enterprise based in Bomet County, Kenya. We grow and supply
-              indigenous and fruit tree seedlings and help households, schools,
-              communities and institutions establish “little forests” of at
-              least 100 trees. By combining tree growing, environmental
-              education and practical planting support, we connect landscape
-              restoration with livelihoods and the protection of water sources.
-            </p>
-          </div>
+        <div
+          className="relative overflow-hidden rounded-3xl bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: "url('/carousel/treenursey.png')" }}
+        >
+          {/* Dark overlay for text legibility */}
+          <div className="absolute inset-0 bg-black/55" aria-hidden="true" />
 
-          <HeroCarousel />
+          <div className="relative px-8 py-16 sm:px-12 sm:py-20 lg:px-16 lg:py-28">
+            <div className="max-w-2xl">
+              <p className="eyebrow text-white/80">About us</p>
+              <h2 className="mt-3 text-3xl leading-tight text-white sm:text-4xl">
+                A nature-inspired social enterprise, rooted in Bomet.
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-white/90">
+                Little Forest Nursery Limited is a nature-inspired women owned
+                social enterprise based in Bomet County, Kenya. We grow and
+                supply indigenous and fruit tree seedlings and help households,
+                schools, communities and institutions establish “little
+                forests” of at least 100 trees. By combining tree growing,
+                environmental education and practical planting support, we
+                connect landscape restoration with livelihoods and the
+                protection of water sources.
+              </p>
+            </div>
+          </div>
         </div>
+
         <div className="mt-12">
           <p className="text-sm font-medium text-foreground">
             We specialize in the propagation and sale of:
