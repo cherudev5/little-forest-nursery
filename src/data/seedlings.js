@@ -40,7 +40,7 @@ export const seedlings = [
     name: "Avocado seedling",
     description:
       "A carefully raised fruit seedling that pairs household nourishment with a greener homestead.",
-    price: 18,
+    price: 180,
     available: 95,
     image: "/Seedlings/avocado-seedling.png",
   },
